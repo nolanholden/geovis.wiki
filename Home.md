@@ -6,22 +6,22 @@
 
 # **Vehicle Flight Phases**
 _(Assuming two-stage)_
-+ Pad
-+ Thrust 1
++ **Pad**
++ **Thrust 1**
 ---> Stage 1 fuel depleted
-+ Coast 1 Unseparated
++ **Coast 1 Unseparated**
 ---> Stage separation
-+ Coast 1 Separated
++ **Coast 1 Separated**
 ---> Stage 2 ignition
-+ Thrust 2
++ **Thrust 2**
 ---> Stage 2 fuel depleted
-+ Coast 2
++ **Coast 2**
 ---> (potentially* vehicle apogee)
 ---> (Drogue parachute deploys)
-+ Drogue Parachute Deployed
++ **Drogue Parachute Deployed**
 ---> Main parachute deploys
-+ Main Parachute Deployed
-+ Vehicle Landed
++ **Main Parachute Deployed**
++ **Vehicle Landed**
 
 \* Drogue chute can potentially deploy prior to apogee
 
@@ -29,15 +29,15 @@ _Note: There exists no guarantee that the vehicle executes any of these events s
 
 Excluding the transition events, which can be considered to be instantaneous transitions between the flight phases, we have:
 
-+ Pad
-+ Thrust 1
-+ Coast 1 Unseparated
-+ Coast 1 Separated
-+ Thrust 2
-+ Coast 2
-+ Drogue
-+ Main
-+ Landed
++ **Pad**
++ **Thrust 1**
++ **Coast 1 Unseparated**
++ **Coast 1 Separated**
++ **Thrust 2**
++ **Coast 2**
++ **Drogue Deployed**
++ **Main Deployed**
++ **Landed**
 
 ## PAD
 + **Pad Altitude**
