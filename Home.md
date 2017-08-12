@@ -1,7 +1,7 @@
 
 ***
 
-#### Current development: Latent Flight-phase analysis and eventually flight command and control.
+#### Current development: Latent Flight-phase analysis and (eventually) flight command and control.
 
 
 # **Vehicle Flight Phases**
